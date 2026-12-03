@@ -7372,7 +7372,51 @@
       "pk": null,
       "vs": null,
       "info": "macaujc.com 接口數據來源、邮件技術支持：service@macaujc.com"
+    },
+    {
+      "suit": null,
+      "expect": "2026336",
+      "openTime": "2026-12-02 21:32:32",
+      "type": "8",
+      "openCode": "33,25,17,42,07,46,02",
+      "wave": "green,blue,green,blue,red,red,red",
+      "zodiac": "狗,马,虎,牛,鼠,鸡,蛇",
+      "oddEven": null,
+      "allOddEven": null,
+      "bigSmall": null,
+      "allBigSmall": null,
+      "firstsecend": 0,
+      "left3": null,
+      "mid3": null,
+      "right3": null,
+      "pet": null,
+      "verify": false,
+      "pk": null,
+      "vs": null,
+      "info": "macaujc.com 接口數據來源、邮件技術支持：service@macaujc.com"
+    },
+    {
+      "suit": null,
+      "expect": "2026337",
+      "openTime": "2026-12-03 21:32:32",
+      "type": "8",
+      "openCode": "48,03,26,33,25,11,02",
+      "wave": "blue,blue,blue,green,blue,green,red",
+      "zodiac": "羊,龙,蛇,狗,马,猴,蛇",
+      "oddEven": null,
+      "allOddEven": null,
+      "bigSmall": null,
+      "allBigSmall": null,
+      "firstsecend": 0,
+      "left3": null,
+      "mid3": null,
+      "right3": null,
+      "pet": null,
+      "verify": false,
+      "pk": null,
+      "vs": null,
+      "info": "macaujc.com 接口數據來源、邮件技術支持：service@macaujc.com"
     }
   ],
-  "timestamp": 1796217115445
+  "timestamp": 1796318725266
 }
