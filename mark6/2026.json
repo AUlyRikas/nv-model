@@ -7658,7 +7658,29 @@
       "pk": null,
       "vs": null,
       "info": "macaujc.com 接口數據來源、邮件技術支持：service@macaujc.com"
+    },
+    {
+      "suit": null,
+      "expect": "2026349",
+      "openTime": "2026-12-15 21:32:32",
+      "type": "8",
+      "openCode": "47,49,33,18,21,31,48",
+      "wave": "blue,green,green,red,green,blue,blue",
+      "zodiac": "猴,马,狗,牛,狗,鼠,羊",
+      "oddEven": null,
+      "allOddEven": null,
+      "bigSmall": null,
+      "allBigSmall": null,
+      "firstsecend": 0,
+      "left3": null,
+      "mid3": null,
+      "right3": null,
+      "pet": null,
+      "verify": false,
+      "pk": null,
+      "vs": null,
+      "info": "macaujc.com 接口數據來源、邮件技術支持：service@macaujc.com"
     }
   ],
-  "timestamp": 1797336505170
+  "timestamp": 1797405968071
 }
