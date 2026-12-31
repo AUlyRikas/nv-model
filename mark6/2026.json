@@ -8010,7 +8010,29 @@
       "pk": null,
       "vs": null,
       "info": "macaujc.com 接口數據來源、邮件技術支持：service@macaujc.com"
+    },
+    {
+      "suit": null,
+      "expect": "2026365",
+      "openTime": "2026-12-31 21:32:32",
+      "type": "8",
+      "openCode": "38,07,35,19,42,36,41",
+      "wave": "green,red,red,red,blue,blue,blue",
+      "zodiac": "蛇,鼠,猴,鼠,牛,羊,虎",
+      "oddEven": null,
+      "allOddEven": null,
+      "bigSmall": null,
+      "allBigSmall": null,
+      "firstsecend": 0,
+      "left3": null,
+      "mid3": null,
+      "right3": null,
+      "pet": null,
+      "verify": false,
+      "pk": null,
+      "vs": null,
+      "info": "macaujc.com 接口數據來源、邮件技術支持：service@macaujc.com"
     }
   ],
-  "timestamp": 1798666517586
+  "timestamp": 1798752554240
 }
